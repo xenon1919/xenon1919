@@ -38,6 +38,14 @@
 
 ---
 
+## 💻 Live from my terminal
+
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Animated terminal: whoami, focus areas and project results" width="100%" />
+</p>
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
@@ -83,6 +91,14 @@
     </td>
   </tr>
 </table>
+
+---
+
+## 🧠 How My Agents Think
+
+<p align="center">
+  <img src="./assets/agent-pipeline.svg" alt="Animated agentic RAG pipeline: query, plan, retrieve, rerank, generate, verify with retry loop" width="100%" />
+</p>
 
 ---
 
