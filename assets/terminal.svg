@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="860" height="418" viewBox="0 0 860 418">
+<style>
+.t{font-family:'Fira Code','JetBrains Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:15px;white-space:pre}
+.r0{animation:type0 0.50s steps(6) 0.60s forwards}@keyframes type0{to{width:60px}}
+.o1{opacity:0;animation:fade .3s ease 1.45s forwards}
+.r2{animation:type2 0.78s steps(13) 2.00s forwards}@keyframes type2{to{width:125px}}
+.o3{opacity:0;animation:fade .3s ease 3.13s forwards}
+.r4{animation:type4 1.80s steps(30) 3.68s forwards}@keyframes type4{to{width:283px}}
+.o5{opacity:0;animation:fade .3s ease 5.83s forwards}
+.r6{animation:type6 1.68s steps(28) 6.38s forwards}@keyframes type6{to{width:264px}}
+.o7{opacity:0;animation:fade .3s ease 8.41s forwards}
+.r8{animation:type8 0.72s steps(12) 8.96s forwards}@keyframes type8{to{width:116px}}
+.o9{opacity:0;animation:fade .3s ease 10.03s forwards}
+.o_end,.cur{opacity:0;animation:fade .2s 10.58s forwards}
+.cur{animation:fade .2s 10.58s forwards, blink 1s step-end 10.78s infinite}
+@keyframes fade{to{opacity:1}}@keyframes blink{50%{opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#24c6dc"/><stop offset=".5" stop-color="#302b63"/><stop offset="1" stop-color="#24c6dc"/></linearGradient></defs>
+<rect x="1" y="1" width="858" height="416" rx="14" fill="#0d1117" stroke="url(#g)" stroke-width="2"/>
+<path d="M1 15 a14 14 0 0 1 14 -14 H845 a14 14 0 0 1 14 14 V40 H1 Z" fill="#161b22"/>
+<line x1="1" y1="40" x2="859" y2="40" stroke="#30363d"/>
+<circle cx="24" cy="21" r="6.5" fill="#ff5f57"/><circle cx="46" cy="21" r="6.5" fill="#febc2e"/><circle cx="68" cy="21" r="6.5" fill="#28c840"/>
+<text x="430.0" y="26" text-anchor="middle" class="t" fill="#8b949e" style="font-size:13px">rishi@xenon1919: ~</text>
+<text x="28" y="82" class="t"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~ </tspan></text>
+<clipPath id="c0"><rect class="r0" x="65.2" y="65" height="25" width="0"/></clipPath>
+<text x="65.2" y="82" class="t" fill="#e6edf3" clip-path="url(#c0)">whoami</text>
+<text x="46.6" y="107" class="t o1"><tspan fill="#24c6dc">Rishi Sai Teja</tspan><tspan fill="#c9d1d9"> — builds AI agents, RAG systems &amp; voice AI</tspan></text>
+<text x="28" y="143.25" class="t"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~ </tspan></text>
+<clipPath id="c2"><rect class="r2" x="65.2" y="126.25" height="25" width="0"/></clipPath>
+<text x="65.2" y="143.25" class="t" fill="#e6edf3" clip-path="url(#c2)">cat focus.txt</text>
+<text x="46.6" y="168.25" class="t o3"><tspan fill="#a78bfa">agentic RAG</tspan><tspan fill="#6e7681">  ·  </tspan><tspan fill="#a78bfa">LLM evaluation</tspan><tspan fill="#6e7681">  ·  </tspan><tspan fill="#a78bfa">multilingual voice agents</tspan></text>
+<text x="28" y="204.5" class="t"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~ </tspan></text>
+<clipPath id="c4"><rect class="r4" x="65.2" y="187.5" height="25" width="0"/></clipPath>
+<text x="65.2" y="204.5" class="t" fill="#e6edf3" clip-path="url(#c4)">python eval.py --project vaani</text>
+<text x="46.6" y="229.5" class="t o5"><tspan fill="#3fb950">✔ </tspan><tspan fill="#c9d1d9">entity errors   </tspan><tspan fill="#3fb950">20% → 0%</tspan><tspan fill="#3fb950">     ✔ </tspan><tspan fill="#c9d1d9">wrong bookings  </tspan><tspan fill="#3fb950">0 / 125</tspan></text>
+<text x="28" y="265.75" class="t"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~ </tspan></text>
+<clipPath id="c6"><rect class="r6" x="65.2" y="248.75" height="25" width="0"/></clipPath>
+<text x="65.2" y="265.75" class="t" fill="#e6edf3" clip-path="url(#c6)">raglab benchmark --sweep all</text>
+<text x="46.6" y="290.75" class="t o7"><tspan fill="#f2cc60">✔ </tspan><tspan fill="#c9d1d9">runtime  </tspan><tspan fill="#f2cc60">23 min → under 2.5 min</tspan></text>
+<text x="28" y="327.0" class="t"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~ </tspan></text>
+<clipPath id="c8"><rect class="r8" x="65.2" y="310.0" height="25" width="0"/></clipPath>
+<text x="65.2" y="327.0" class="t" fill="#e6edf3" clip-path="url(#c8)">echo $STATUS</text>
+<text x="46.6" y="352.0" class="t o9"><tspan fill="#ff7b72">open to collaborate on AI, agents &amp; data — say hi!</tspan></text>
+<text x="28" y="388.25" class="t o_end"><tspan fill="#3fb950">➜</tspan><tspan fill="#58a6ff"> ~ </tspan></text>
+<rect class="cur" x="65.2" y="374.25" width="9.3" height="18" fill="#24c6dc"/>
+</svg>
