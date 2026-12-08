@@ -25,7 +25,7 @@
 
 ## 🧑‍🚀 About Me
 
-<img align="right" width="380" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xenon1919&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+
 
 - 🤖 Building **GenAI & agentic apps** with LangGraph, LangChain and MCP
 - 🎙️ Shipped **Vaani**, a real-time voice agent speaking Telugu, Hindi & English (~790 ms to first audio)
