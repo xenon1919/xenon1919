@@ -1,4 +1,4 @@
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ --> 
 <a href="https://www.justcallrishi.me">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=220&section=header&text=Rishi%20Sai%20Teja&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20%E2%80%A2%20Agentic%20Systems%20%E2%80%A2%20RAG%20%E2%80%A2%20Voice%20AI&descAlignY=60&descSize=18&animation=fadeIn" />
 </a>
